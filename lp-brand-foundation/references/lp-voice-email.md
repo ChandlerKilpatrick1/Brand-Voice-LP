@@ -9,8 +9,9 @@ For newsletter-specific rules (structure, images, upsell sections), see `lp-voic
 ## Subject Lines
 
 - Clear and specific, not clever for cleverness's sake
+- NEVER use the word "free" in subject lines. It hurts domain reputation and deliverability.
 - **Named AI product + news hook = highest opens.** Subject lines that name a specific AI product or tool get 35%+ open rates. The worst performer had no brand name at all (15% opens). Always include a recognizable name (ChatGPT, Claude, Gemini, Cursor, etc.) when relevant.
-- Lead with what the reader gets: "Free course: Prompt Hacking Fundamentals" over "You won't believe what hackers can do with prompts"
+- Lead with what the reader gets: "Prompt Hacking Fundamentals is live" over "You won't believe what hackers can do with prompts"
 - For course launches: "[New] Course Name" or "Course Name is live"
 - For newsletters: lead with the most interesting finding or topic, ideally naming a specific AI product
 
