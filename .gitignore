@@ -1,0 +1,5 @@
+# Skill outputs — generated content, not reusable skill infrastructure
+output/
+
+# macOS system files
+.DS_Store

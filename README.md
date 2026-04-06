@@ -1,0 +1,50 @@
+# Learn Prompting — Growth Skills
+
+This repository is the single source of truth for all Learn Prompting growth marketing skills used with Claude (Chat, Code, and Co-work).
+
+## How It Works
+
+Skills are structured instructions that tell Claude how to create on-brand content. Each skill folder contains a `SKILL.md` file (the workflow) and optionally references shared brand files.
+
+## Repository Structure
+
+```
+learnprompting-growth-skills/
+├── README.md
+├── CLAUDE.md
+├── .gitignore
+├── output/                        ← All skill outputs, flat (git-ignored, local only)
+│
+└── lp-brand-foundation/           ← Shared brand reference library (never run directly)
+    ├── SKILL.md                   ← Index: tells workflows which files to load
+    └── references/
+        ├── lp-voice-core.md           ← Universal brand voice rules
+        ├── lp-voice-linkedin.md       ← LinkedIn-specific voice rules
+        ├── lp-voice-email.md          ← Email-specific voice rules + Beehiiv insights
+        ├── lp-voice-newsletter.md     ← Newsletter structure, format, upsell, and process standards
+        ├── lp-voice-landing-page.md   ← Landing page / website copy rules
+        ├── lp-anti-patterns.md        ← Banned words, AI tells, structural flags
+        ├── lp-about-company.md        ← Company background and positioning
+        ├── lp-icp.md                  ← 3 validated ICPs + subscriber enrichment data
+        ├── lp-analytics-benchmarks.md ← Performance metrics, subscriber demographics, email data
+        └── lp-brand-kit.md            ← Visual identity: colors, fonts, logo usage
+```
+
+## Skill Descriptions (for Claude Chat Projects)
+
+No workflow skills have been created yet. The brand foundation is ready for workflows to reference. See CLAUDE.md for how to add new skills.
+
+## How to Update Skills
+
+When feedback is received on content produced by these skills:
+
+1. Identify which reference file needs updating (usually `lp-anti-patterns.md`, a template file, or a voice file)
+2. Make the edit (via Claude Code, GitHub web editor, or locally)
+3. Commit with a clear message describing the change
+4. Push to main (or open a pull request for review)
+
+All future content runs will automatically use the updated rules.
+
+## Naming Convention
+
+All files use the `lp-` prefix to prevent conflicts when managing multiple clients or brands.
