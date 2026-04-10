@@ -4,6 +4,8 @@ Operational metrics and performance data. Use this file when a workflow needs pe
 
 **Data source:** Publicly available information from learnprompting.org, social media profiles, published materials, subscriber enrichment analysis (early 2025 cohort), and Beehiiv email performance data.
 
+**Last updated:** April 2026. Subscriber and revenue figures change frequently — verify before using in external-facing content or strategic decisions.
+
 ---
 
 ## Platform Scale
@@ -141,9 +143,18 @@ Growth is driven by individual discovery. The near 1:1 company-to-subscriber rat
 
 <!-- TODO: Add active members, messages per day, top channels, community health metrics -->
 
+## Subscriber & Revenue Metrics (as of April 2026)
+
+- **Active paid subscribers:** ~650
+- **Average LTV:** ~$60
+- **Average retention:** ~1.5 months (most subscribers on monthly plans)
+- **Average subscriber payment:** ~$28/month (blended across monthly and annual plans)
+- **Acquisition model:** Organic only — no paid advertising to date
+- **Specialization pre-launch (Google AI Studio):** ~1,800 Luma signups
+
 ## Course Performance
 
-<!-- TODO: This section needs internal data:
+<!-- TODO: This section still needs internal data:
 - Enrollments per course
 - Free vs. paid conversion rates
 - Course completion rates

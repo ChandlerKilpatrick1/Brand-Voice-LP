@@ -25,6 +25,7 @@ This skill holds all shared brand references for Learn Prompting. It produces no
 | `references/lp-icp.md` | Three validated ICPs (Tech Practitioner, Business Leader, Security Professional) with subscriber data, triggers, behaviors, barriers, and content guidance | Needs to target a specific audience segment |
 | `references/lp-analytics-benchmarks.md` | Performance metrics, subscriber demographics, Beehiiv email data, traffic sources. Operational metrics. | Needs performance context, benchmarks, or strategy data. Most content workflows do NOT need this. |
 | `references/lp-brand-kit.md` | Visual brand identity: logo, color palette, typography, imagery rules, layout patterns, asset specs by channel | Creates or briefs any visual/designed asset (graphics, decks, PDFs, email headers, event banners) |
+| `references/lp-business-context.md` | Active business challenges, revenue model status, pricing tensions, growth channel exploration. Strategic context, not content rules. | Needs strategic context for campaign planning, positioning, or growth strategy. NOT for standard content creation. |
 
 ## Files not yet created (add when ready)
 

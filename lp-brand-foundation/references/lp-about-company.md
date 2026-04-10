@@ -62,8 +62,11 @@ Learn Prompting's research credentials are its strongest differentiator. No othe
 - Advanced Prompt Hacking
 - AI Red-Teaming and AI Security Masterclass (available on-demand and live)
 
-**Specializations:**
-- Google AI Studio Specialization
+**Specializations** (one-off paid courses, distinct from subscription):
+- Google AI Studio Specialization — "Build Real Apps with Google AI Studio." Three guided, project-based apps with video walkthroughs, copy-paste prompts, and certificate of completion. No coding experience required. URL: https://learnprompting.org/specializations/google-ai-studio
+
+**Planned future product types:**
+- Masterclasses (not yet launched)
 
 ### Free Offerings
 - Open-source prompt engineering documentation (60+ modules, 9 languages)
@@ -76,12 +79,22 @@ Learn Prompting's research credentials are its strongest differentiator. No othe
 | Tier | Price | Key Features |
 |------|-------|-------------|
 | Free | $0 | Free courses, certificates of completion |
-| Plus | $21/month (billed annually) | Full course library, AI Playground with AI Tutor, hand-graded projects, Discord community, priority support |
+| Plus (monthly) | $39/month | Full course library, AI Playground with AI Tutor, hand-graded projects, Discord community, priority support |
+| Plus (annual) | $21/month (billed annually) | Same as Plus monthly |
 | Teams | $25/seat/month (billed annually, 2-99 users) | All Plus features + personalized learning paths, admin dashboard |
 | Enterprise | Contact Sales (100+ users) | All Plus features + tailored projects, dedicated CSM, advanced analytics, SSO (Okta, Auth0, Azure), LMS/LXP integrations |
+| Specializations | $100 one-time (launch discount; regular $250) | Individual project-based courses with lifetime access, certificate of completion |
+
+**Average subscriber payment:** ~$28/month blended across monthly and annual plans (as of April 2026).
 
 ### HackAPrompt Platform
 Gamified prompt security research tool. Used for competitive AI red-teaming. Partners with frontier AI labs for adversarial testing research.
+
+## Platform Infrastructure
+
+- **Current LMS:** Thinkific (courses hosted here as of April 2026)
+- **Migration in progress:** Moving to a custom-built LMS backed by Supabase
+- **Payments:** Stripe
 
 ## Pedagogical Approach
 
@@ -138,6 +151,7 @@ Learn Prompting's teaching methodology has specific conventions:
 - **Institutional adoption:** Companies adopt Learn Prompting for team training, bringing in employees
 - **Open-source contributors:** 100+ contributors who also promote the platform organically
 - **Newsletter:** 150,000+ professionals
+- **Luma:** ~1,800 signups for Google AI Studio Specialization pre-launch (event/registration channel)
 
 ## Links and Contact
 
@@ -189,7 +203,6 @@ Three things separate Learn Prompting from the market:
 - Learn Prompting company LinkedIn URL
 - Discord invite link
 - Contact email
-- Revenue or business metrics (if shareable)
 - Number of certifications issued
 - Enterprise client names (beyond the "used internally by" list)
 - Course completion rates

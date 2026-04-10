@@ -27,7 +27,8 @@ learnprompting-growth-skills/
         ├── lp-about-company.md        ← Company background and positioning
         ├── lp-icp.md                  ← 3 validated ICPs + subscriber enrichment data
         ├── lp-analytics-benchmarks.md ← Performance metrics, subscriber demographics, email data
-        └── lp-brand-kit.md            ← Visual identity: colors, fonts, logo usage
+        ├── lp-brand-kit.md            ← Visual identity: colors, fonts, logo usage
+        └── lp-business-context.md     ← Business challenges, revenue model, growth strategy context
 ```
 
 ## Skill Descriptions (for Claude Chat Projects)
