@@ -5,7 +5,7 @@ Run a final check against this list before delivering any post.
 ## Banned Words
 
 ### Verbs (NEVER USE)
-delve, delving, dive into, deep dive, embark, embarking, foster, fostering, harness, harnessing, leverage, leveraging, unlock, unlocking (for abstract things), unpack, unpacking, underscore, underscores, bolster, spearhead, streamline, illuminate, facilitate, utilize (just say "use"), endeavor, transcend, revolutionize, unleash, elevate, unveil, shed light
+delve, delving, dive into, deep dive, embark, embarking, foster, fostering, harness, harnessing, leverage, leveraging, navigate (as in "navigate the landscape"), unlock, unlocking (for abstract things), unpack, unpacking, underscore, underscores, bolster, spearhead, streamline, illuminate, facilitate, utilize (just say "use"), endeavor, transcend, revolutionize, unleash, elevate, unveil, shed light
 
 ### Adjectives (NEVER USE)
 crucial, critical, vital, pivotal, paramount, robust, seamless, seamlessly, cutting-edge, game-changing, game-changer, transformative, innovative, compelling, nuanced, intricate, multifaceted, meticulous, invaluable, profound, vibrant, dynamic, essential (overused), significant (overused), daunting, ever-evolving, whimsical, bustling

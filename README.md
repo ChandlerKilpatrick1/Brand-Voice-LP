@@ -18,10 +18,12 @@ learnprompting-growth-skills/
 └── lp-brand-foundation/           ← Shared brand reference library (never run directly)
     ├── SKILL.md                   ← Index: tells workflows which files to load
     └── references/
-        ├── lp-voice-core.md           ← Universal brand voice rules
-        ├── lp-voice-linkedin.md       ← LinkedIn-specific voice rules
-        ├── lp-voice-email.md          ← Email-specific voice rules + Beehiiv insights
+        ├── lp-voice-core.md           ← Universal brand voice rules, pillars, tone spectrum, revision checklist
+        ├── lp-voice-linkedin.md       ← LinkedIn-specific voice rules, content type arcs, ICP bridging
+        ├── lp-voice-twitter.md        ← X/Twitter-specific voice rules, thread format, product launch arcs
+        ├── lp-voice-email.md          ← Email-specific voice rules, sub-segments, Beehiiv insights
         ├── lp-voice-newsletter.md     ← Newsletter structure, format, upsell, and process standards
+        ├── lp-voice-discord.md        ← Discord community voice rules, announcements, responses
         ├── lp-voice-landing-page.md   ← Landing page / website copy rules
         ├── lp-anti-patterns.md        ← Banned words, AI tells, structural flags
         ├── lp-about-company.md        ← Company background and positioning

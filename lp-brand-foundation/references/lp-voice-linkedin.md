@@ -2,12 +2,27 @@
 
 Load lp-voice-core.md first. These rules layer on top of the core voice for LinkedIn content only.
 
+## Channel Profile
+
+**Primary audience:** Business Leaders and Entrepreneurs (highest willingness-to-pay segment) evaluating AI education and strategy, plus Tech Practitioners assessing platform depth. Decision-makers scanning for proof, not promises.
+
+**Tone dial setting:** Measured + Warm. Research-led authority with an accessible entry point. Longer-form but scannable.
+
+## Voice Traits to Amplify
+
+- Third-person brand voice throughout
+- Research-led: open with a finding, a result, or a named speaker before opinion
+- Specific numbers: paper counts, technique counts, user counts
+- Anti-hype positioning: "No filtered marketing" framing
+- Credit team members and collaborators by name
+
 ## Formatting
 
 - Use standard bullet points (-, not emoji bullets) for lists within posts
 - Use line breaks and whitespace generously for mobile readability
 - Always end with a link or CTA on its own line: "Link: [url]" or "Full course: [url]"
 - Bold text sparingly for emphasis on key claims or numbers
+- Hashtags at end (3-5 max)
 
 ## Hook Optimization
 
@@ -38,6 +53,53 @@ Learn Prompting uses emoji sparingly on LinkedIn, not as signature formatting:
 - Maximum: 2,500 characters
 - Shorter is fine when the content warrants it
 
+---
+
+## Content Type Arcs
+
+### LinkedIn Post (Event / Announcement)
+
+1. Bold opening line optimized for the "see more" cut (~210 characters): a specific number, finding, or announcement
+2. Context and evidence: what happened, what it means, with specific details
+3. Practical details (date, time, link) toward the bottom
+4. Hashtags at end (3-5 max)
+
+**Example (event promotion):**
+
+> We're going live with the Google AI Studio team.
+>
+> On April 1, Logan Kilpatrick and Ammaar Reshi are joining us live to build a real app from scratch and show the new AI Studio tools in action.
+>
+> No filtered marketing. No secondhand explanations. Just the builders, the tools, and your questions live.
+
+### LinkedIn Post (Research Insight / Thought Leadership)
+
+1. Contrarian or surprising finding that challenges a common assumption (~210 characters, optimized for the "see more" cut)
+2. Evidence from The Prompt Report, benchmark data, or direct experimentation
+3. Implication for the reader's work: what this means for how they build, hire, or invest
+4. Institutional proof or a link to go deeper
+5. Hashtags at end (3-5 max)
+
+---
+
+## Bridging Both ICPs
+
+The subscriber base is nearly split between Tech Practitioners and Business Leaders. The strongest LinkedIn content pairs a technical finding with a strategic implication. Open with the finding (hooks practitioners), then extend it into a business decision (holds leaders).
+
+**Example (research insight bridging both ICPs):**
+
+> Most prompt engineering advice online is wrong.
+>
+> The Prompt Report analyzed 1,500+ academic papers. Out of 200+ documented techniques, only a handful consistently move benchmarks across models.
+>
+> If you're a developer, this changes which techniques you default to in production.
+>
+> If you're a founder betting headcount on AI features, this changes how you evaluate whether your team is doing it right.
+>
+> The full breakdown: [link]
+
+---
+
 ## Learn Prompting LinkedIn Posts
 
 All LinkedIn content uses the brand voice. No personal/first-person voice.
@@ -51,3 +113,12 @@ All LinkedIn content uses the brand voice. No personal/first-person voice.
 - Lead with the value to the reader, not the announcement itself
 - Course promotions focus on what you'll be able to do, not what the course contains
 - Can be opinionated and direct: "Most prompt engineering advice online is wrong. Here's what the research actually says."
+
+## What to Avoid on This Channel
+
+- Emoji bullet points (use standard text bullets)
+- Posts over 2,500 characters
+- Generic hooks that could apply to any AI company ("AI is moving fast")
+- Engagement theater ("What do you think?" with no actual dialogue)
+- Personal voice or first-person framing
+- Vague hooks without a specific angle

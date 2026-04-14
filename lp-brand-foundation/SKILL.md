@@ -15,10 +15,12 @@ This skill holds all shared brand references for Learn Prompting. It produces no
 
 | File | What it covers | Load when the workflow... |
 |------|---------------|--------------------------|
-| `references/lp-voice-core.md` | Universal brand voice: tone, sentence patterns, vocabulary, writing preferences, the Ultimate Test | Always load this for any LP content |
-| `references/lp-voice-linkedin.md` | LinkedIn-specific rules: formatting, hook optimization, brand voice, character counts | Creates LinkedIn posts |
-| `references/lp-voice-email.md` | Email-specific rules: link placement, CTA structure, paragraph conventions, sign-off, subject line optimization, segmentation, deliverability | Creates emails |
-| `references/lp-voice-newsletter.md` | Newsletter-specific rules: structure, header images, upsell sections, process standards, Beehiiv performance insights | Creates or reviews newsletters |
+| `references/lp-voice-core.md` | Universal brand voice: pillars, signature moves, tone spectrum, sentence preferences, revision checklist, examples | Always load this for any LP content |
+| `references/lp-voice-linkedin.md` | LinkedIn-specific rules: formatting, hook optimization, content type arcs, ICP bridging, character counts | Creates LinkedIn posts |
+| `references/lp-voice-twitter.md` | X/Twitter-specific rules: thread format, product launch arcs, research threads, practitioner-first tone | Creates X/Twitter posts or threads |
+| `references/lp-voice-email.md` | Email-specific rules: link placement, CTA structure, sub-segments (newsletter, transactional, launch, conversion), deliverability | Creates emails |
+| `references/lp-voice-newsletter.md` | Newsletter-specific rules: content type arc, structure, header images, upsell sections, process standards, Beehiiv performance insights | Creates or reviews newsletters |
+| `references/lp-voice-discord.md` | Discord community rules: announcements, community responses, conversational tone, formatting | Creates Discord announcements or community responses |
 | `references/lp-voice-landing-page.md` | Landing page and website copy rules: headline patterns, section structure, CTA conventions, proof layering, course page architecture | Creates or updates website/landing page copy |
 | `references/lp-anti-patterns.md` | Banned words, phrases, structural patterns, AI tells. Single source of truth for all LP content. | Always load this for any LP content |
 | `references/lp-about-company.md` | Company background, positioning, key people, products, what we do and don't say | Needs accurate company context or positioning |
@@ -29,7 +31,6 @@ This skill holds all shared brand references for Learn Prompting. It produces no
 
 ## Files not yet created (add when ready)
 
-- `references/lp-voice-twitter.md` — Twitter/X channel rules (add when voice is established from real posts)
 - `references/lp-voice-youtube.md` — YouTube channel rules (add when video content strategy is defined)
 - `references/lp-linkedin-templates.md` — LinkedIn post templates by type (add when brand posting patterns are documented)
 - `references/lp-real-examples.md` — Annotated real LinkedIn/social posts (add when examples are collected)

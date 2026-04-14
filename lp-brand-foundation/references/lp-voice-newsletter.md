@@ -6,6 +6,19 @@ Load lp-voice-core.md and lp-voice-email.md first. These rules layer on top of b
 
 ---
 
+## Content Type Arc
+
+Every newsletter follows this structure:
+
+1. "Hey there," greeting + header image
+2. Product or news hook: what happened and why it matters, in two sentences
+3. Walkthrough with screenshots and embedded tweets (what it is, how to use it)
+4. "My Thoughts" editorial section (opinion clearly separated from reporting)
+5. CTA or course mention if relevant (never the final element)
+6. Warm sign-off: "Happy Learning!" or personal name ("Chandler")
+
+---
+
 ## Structure & Format
 
 ### Header Image
@@ -18,7 +31,7 @@ Load lp-voice-core.md and lp-voice-email.md first. These rules layer on top of b
 - Spread images out across the email so they're not back-to-back. Alternate between copy and visuals.
 
 ### Visual Breaks
-- Separate distinct sections with a clear visual break. Use a background color change to distinguish the event recap from the upsell section.
+- Separate distinct sections with a clear visual break. Use a background color change, line break, or other visual separator to distinguish the event recap from the upsell section.
 - A long, plain white block of text with no visual differentiation looks like one undifferentiated wall of content.
 
 ### Heading Hierarchy
@@ -42,7 +55,7 @@ All general email CTA rules from `lp-voice-email.md` apply. Additional newslette
   - A "Learn More" button early → links to the landing page
   - A "Preorder Now" button at the bottom → links directly to the Stripe checkout page
   - Rationale: readers who are already compelled shouldn't have to navigate through the landing page. A direct checkout link captures strong purchase intent.
-- Do not repeat the same CTA link twice in the same newsletter. One instance per link is sufficient.
+- A CTA link can appear both inline (as hyperlinked text) and as a standalone URL or button, but avoid repeating the same format twice.
 - Limit the total number of links to protect deliverability. Only include links that are essential; remove any that readers can easily find themselves.
 
 ---
@@ -77,14 +90,6 @@ All rules from `lp-anti-patterns.md` apply, plus these newsletter-specific tells
 - Em dashes used as stylistic flourishes
 - Redundant phrasing (e.g., "copy paste prompts" alongside "prompt library" — remove one)
 - Overly formal or stiff sentence structures that feel machine-generated
-
----
-
-## Process Standards
-
-- Newsletter draft must be shared **24 hours before the send date** to allow time for a full iteration cycle.
-- **Esme reviews copy** for AI patterns and brand voice. **Chandler handles layout** and formatting changes. Divide and conquer.
-- Past newsletters are available in Beehiiv and on the learnprompting.org blog. Use them as reference for tone and format consistency.
 
 ---
 

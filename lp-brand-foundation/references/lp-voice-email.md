@@ -6,6 +6,16 @@ For newsletter-specific rules (structure, images, upsell sections), see `lp-voic
 
 ---
 
+## Shared Principles Across All Email Types
+
+- "Hey there," is the standard opening for all emails
+- Never end on a sales line. Always close with "Happy Learning!" or a personal sign-off ("Chandler & the Learn Prompting team")
+- Subject lines must name a specific AI product or tool when possible (drives 35%+ opens)
+- One clear CTA per email. Links on their own line, never hyperlinked as full sentences
+- First-person "we" is allowed here (exception to the third-person rule on social channels)
+
+---
+
 ## Subject Lines
 
 - Clear and specific, not clever for cleverness's sake
@@ -22,7 +32,7 @@ For newsletter-specific rules (structure, images, upsell sections), see `lp-voic
 - Secondary links must be embedded as hyperlinked text, never shown as raw URLs
 - No links placed inline within prose paragraphs. Every link sits on a dedicated line.
 - **Never hyperlink a full sentence.** This is the #1 "scam detector" signal for readers. It looks unprofessional and untrustworthy. Hyperlink 1-2 words only.
-- Do not repeat the same CTA link twice in the same email. One instance per link is sufficient.
+- A CTA link can appear both inline (as hyperlinked text) and as a standalone URL or button, but avoid repeating the same format twice.
 
 ## Paragraph Rules
 
@@ -49,6 +59,100 @@ For newsletter-specific rules (structure, images, upsell sections), see `lp-voic
 - This creates a consistent, human feel and avoids ending on a transactional note
 - **Never end an email on a sales line.** The last sentence of the email body should never be a purchase prompt (e.g., "Preorder before then and lock in $100"). Always follow the final CTA with the warm sign-off.
 
+---
+
+## Email Sub-Segments
+
+### a. Newsletter Subscribers (Weekly Product/News Content)
+
+**Tone:** Warm, tutorial-like, editorial. The reader is a regular who expects to learn something and hear what the team thinks.
+
+**Example:**
+
+> **Subject:** Google Just Unveiled AI-Generated Worlds
+>
+> Hey there,
+>
+> Back in August 2025, Google shocked the AI world with their new research model that could turn simple images into incredibly interactive worlds.
+>
+> Now that future is here.
+>
+> [product walkthrough with screenshots]
+>
+> My Thoughts: [editorial opinion, 2-3 sentences]
+>
+> Happy Learning!
+
+### b. Transactional / Follow-Up (Event Recordings, Resource Delivery)
+
+**Tone:** Extremely direct. One purpose, stated immediately, with the link.
+
+**Example:**
+
+> **Subject:** Here's the recording from today's live workshop
+>
+> Hey there,
+>
+> Today's Google AI Studio workshop with Logan and Ammaar is now available to watch!
+>
+> Watch the recording: [link]
+>
+> Thanks for helping to kick off our new livestream series!
+>
+> Chandler & the Learn Prompting team
+
+### c. Course Launch / Enrollment
+
+**Tone:** Energetic but grounded. Lead with what the learner will be able to do, not what the course contains. Frame the paid offering as going deeper or going structured, never as unlocking what was held back.
+
+**Example:**
+
+> **Subject:** Google AI Studio Specialization is live
+>
+> Hey there,
+>
+> The Google AI Studio Specialization is available now.
+>
+> It's a hands-on course built with the team behind AI Studio. You'll go from a blank prompt to a deployed app with auth, a database, and a backend.
+>
+> If you watched the livestream, this goes deeper. If you missed it, this is the structured version.
+>
+> Enroll now
+>
+> Happy Learning!
+
+### d. Trial-to-Paid Conversion / Re-Engagement
+
+**Tone:** Direct + Warm. Acknowledge what they've already done. Name the specific value they'd lose or gain. No urgency theater.
+
+**Example:**
+
+> **Subject:** Your trial ends tomorrow
+>
+> Hey there,
+>
+> Your Learn Prompting Plus trial wraps up tomorrow.
+>
+> In the past 3 days you had access to [X courses] and [Y modules]. If any of that was useful, staying on means you keep it all plus everything we ship next.
+>
+> If not, no hard feelings. The free content isn't going anywhere.
+>
+> Stay on Plus
+>
+> Chandler & the Learn Prompting team
+
+---
+
+## Content Type Arc (Transactional / Follow-Up)
+
+1. "Hey there," opening
+2. One clear purpose stated in 1-2 sentences
+3. Link or resource on its own line
+4. Brief forward-looking note if relevant ("We'll be reaching out later this week with...")
+5. Personal sign-off: "Chandler & the Learn Prompting team"
+
+---
+
 ## Tone Notes
 
 - Warmer and more direct than LinkedIn (the reader opted in to receive this)
@@ -65,6 +169,13 @@ For newsletter-specific rules (structure, images, upsell sections), see `lp-voic
 - **"Tease, don't tell" drives clicks.** High opens and high clicks are often opposites. If the email tells the full story, nobody clicks through. Give enough to create interest, then send them to the content.
 - **Tweet/X links are the #1 click magnet.** People click tweets more than official blog posts, especially for visual AI content. Use tweet embeds or links when available.
 - **Price framing should emphasize discount magnitude.** A $50 discount doesn't feel meaningful; $100-$150 does. Make savings feel significant visually (crossed-out original price, bold discount amount).
+
+## What to Avoid in Email
+
+- "I hope this email finds you well" or any greeting filler
+- The word "free" in subject lines (hurts deliverability)
+- Hyperlinked full sentences (triggers scam detectors)
+- Ending on a purchase prompt without a warm sign-off after it
 
 ## Segmentation Rules
 
