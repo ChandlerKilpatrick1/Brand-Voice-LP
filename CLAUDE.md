@@ -48,6 +48,8 @@ The specific rules for the brand voice live in the voice files (`lp-voice-core.m
 - When the user provides a URL, fetch and read it before drafting. Do not ask them to summarize it.
 - Do not supplement source content with web searches unless the user explicitly asks.
 - Do not invent specifics (stats, names, quotes) not present in the source material. If a detail would strengthen the output but isn't available, note the gap.
+- Distinguish platform-level metrics from product-specific metrics. A company's total revenue, user count, or volume cannot be attributed to a single product or feature unless the source explicitly confirms it. When in doubt, frame the stat as belonging to the company and note the product's relationship to it.
+- When a post uses external stats, partner claims, or specific numbers, verify each claim against its named source before drafting. Flag any unverifiable claims to the user before proceeding. Do not embed a claim in a draft and expect it to be caught in review.
 
 ---
 
