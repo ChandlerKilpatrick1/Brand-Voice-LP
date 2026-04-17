@@ -63,7 +63,7 @@ Learn Prompting's research credentials are its strongest differentiator. No othe
 - AI Red-Teaming and AI Security Masterclass (available on-demand and live)
 
 **Specializations** (one-off paid courses, distinct from subscription):
-- Google AI Studio Specialization — "Build Real Apps with Google AI Studio." Three guided, project-based apps with video walkthroughs, copy-paste prompts, and certificate of completion. No coding experience required. URL: https://learnprompting.org/specializations/google-ai-studio
+- Google AI Studio Specialization — "Build Real Apps in Google AI Studio." Project-based course with hands-on practical applications, video walkthroughs, copy-paste prompts, and certificate of completion. No coding experience required. Course is currently hosted on Thinkific at https://learnprompting.thinkific.com/courses/build-real-apps-with-Google-AI-Studio (the canonical landing page may change as the platform migrates off Thinkific).
 
 **Planned future product types:**
 - Masterclasses (not yet launched)
@@ -79,11 +79,11 @@ Learn Prompting's research credentials are its strongest differentiator. No othe
 | Tier | Price | Key Features |
 |------|-------|-------------|
 | Free | $0 | Free courses, certificates of completion |
-| Plus (monthly) | $39/month | Full course library, AI Playground with AI Tutor, hand-graded projects, Discord community, priority support |
+| Plus (monthly) | $39/month | Full subscription course library (excludes Specializations), AI Playground with AI Tutor, hand-graded projects, Discord community, priority support |
 | Plus (annual) | $21/month (billed annually) | Same as Plus monthly |
 | Teams | $25/seat/month (billed annually, 2-99 users) | All Plus features + personalized learning paths, admin dashboard |
 | Enterprise | Contact Sales (100+ users) | All Plus features + tailored projects, dedicated CSM, advanced analytics, SSO (Okta, Auth0, Azure), LMS/LXP integrations |
-| Specializations | $100 one-time (launch discount; regular $250) | Individual project-based courses with lifetime access, certificate of completion |
+| Specializations | $100 one-time (launch discount; regular $250) | Individual project-based courses with lifetime access, certificate of completion. **Sold separately — not included in Plus, Teams, or Enterprise subscriptions.** |
 
 **Average subscriber payment:** ~$28/month blended across monthly and annual plans (as of April 2026).
 
@@ -142,6 +142,13 @@ Learn Prompting's teaching methodology has specific conventions:
 **Valeriia Kuka**
 - **Title:** Head of Content
 - **Background:** Social media growth experience. Credited on documentation pages.
+
+**Chandler Kilpatrick**
+- **Title:** Head of Education & Content
+- **Background:** Has taught hundreds of thousands of people how to use generative AI. Designs the hands-on projects and walkthroughs that make complex tools accessible to learners with no coding background. Lead instructor on the Google AI Studio Specialization.
+- **LinkedIn:** <!-- TODO: Add Chandler's LinkedIn URL -->
+- **X/Twitter:** <!-- TODO: Add Chandler's X handle -->
+- **Use for:** Course launches and announcements where an instructor/spokesperson is named. Default face of vibe coding and build-mode content.
 
 ## Discovery Channels (Known)
 

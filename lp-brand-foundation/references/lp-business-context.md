@@ -12,7 +12,7 @@ Cross-references `lp-about-company.md` (canonical product/pricing) and `lp-analy
 
 - Pre-validation stage: no paid acquisition, relying entirely on organic channels
 - Two revenue streams running in parallel: Plus subscription (recurring) and Specializations (one-off paid courses)
-- Model tension between these two streams (see Pricing Challenges below)
+- The two streams are kept deliberately separate — Specializations are not bundled into Plus (see Specialization vs. Plus Positioning below)
 - Revenue model still being validated before investing in paid ads
 
 ## Active Business Challenges
@@ -23,11 +23,11 @@ High cancellation rate within Thinkific's 3-day trial period. Root cause is a UX
 
 The ongoing platform migration to a custom-built LMS (Supabase-backed) may resolve this if the new checkout and subscription management flow is designed differently.
 
-### Pricing Cannibalization
+### Specialization vs. Plus Positioning
 
-The $100 Specialization (one-off course) competes with the Plus subscription ($39/month or $21/month annual) that promises "access to all courses." A prospective buyer comparing the two has reason to question why they'd pay $100 for one course when a subscription gives access to everything for less.
+Specializations are sold separately and are **not** included in the Plus subscription. This was a deliberate decision to keep the two revenue streams distinct: Plus is the subscription course library, Specializations are standalone project-based products with their own price point and lifetime access.
 
-This tension needs resolution — either through clearer value differentiation, bundling strategy, or pricing adjustment — before scaling paid acquisition.
+The positioning challenge that follows: a prospective buyer comparing the $100 Specialization against the $39/month (or $21/month annual) Plus subscription needs to understand why a Plus subscriber would still pay extra for a Specialization. Marketing must articulate the value differentiation clearly — the depth of the project-based format, the lifetime access, and the certificate — rather than letting the prices be compared head-to-head as substitutes.
 
 ### Platform Migration
 
