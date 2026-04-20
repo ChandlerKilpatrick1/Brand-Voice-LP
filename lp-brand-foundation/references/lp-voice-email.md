@@ -10,7 +10,8 @@ For newsletter-specific rules (structure, images, upsell sections), see `lp-voic
 
 - "Hey there," is the standard opening for all emails
 - Never end on a sales line. Always close with "Happy Learning!" or a personal sign-off ("Chandler & the Learn Prompting team")
-- Subject lines must name a specific AI product or tool when possible (drives 35%+ opens)
+- **Subject lines must name a specific AI product or tool.** This drives 35%+ opens. The product name belongs in the subject, not the preview text — never rely on the preview to carry the named product.
+- **Every email must include preview text.** The preview text is the second hook after the subject line. Write it as a complement to the subject, not a restatement. Aim for 60-90 characters. It should add specificity, context, or curiosity the subject line couldn't fit.
 - One clear CTA per email. Links on their own line, never hyperlinked as full sentences
 - First-person "we" is allowed here (exception to the third-person rule on social channels)
 
@@ -18,12 +19,21 @@ For newsletter-specific rules (structure, images, upsell sections), see `lp-voic
 
 ## Subject Lines
 
-- Clear and specific, not clever for cleverness's sake
+- **Compelling over informational. Think MrBeast thumbnail, not news headline.** A subject line earns the open — it should create curiosity or name a specific, surprising moment, not just announce what's inside. A named moment is the hook; the launch is the payoff. **The ideal subject combines both** — a specific moment AND the named product, e.g., "Ammaar turned Logan into a song in Google AI Studio." A moment alone (no product) forces the preview text to do work the subject should be doing.
 - NEVER use the word "free" in subject lines. It hurts domain reputation and deliverability.
-- **Named AI product + news hook = highest opens.** Subject lines that name a specific AI product or tool get 35%+ open rates. The worst performer had no brand name at all (15% opens). Always include a recognizable name (ChatGPT, Claude, Gemini, Cursor, etc.) when relevant.
-- Lead with what the reader gets: "Prompt Hacking Fundamentals is live" over "You won't believe what hackers can do with prompts"
-- For course launches: "[New] Course Name" or "Course Name is live"
-- For newsletters: lead with the most interesting finding or topic, ideally naming a specific AI product
+- **The product name goes in the subject line, not the preview text.** Subject lines that name a specific AI product, tool, or recognizable person get 35%+ open rates; subjects with no brand name at all drop to 15%. Work a recognizable name (ChatGPT, Claude, Gemini, Google AI Studio, Logan Kilpatrick, etc.) into the subject itself. The preview text complements with a different beat — not the product name.
+- Lead with what the reader gets or what they missed, not what you're doing. "Prompt Hacking Fundamentals is live" beats "You won't believe what hackers can do with prompts," but a specific moment from a live session beats both.
+- For course launches: a named moment from a live event, a surprising result, or "[Course Name] is live" as a fallback when no moment exists.
+- For newsletters: lead with the most interesting finding or topic, ideally naming a specific AI product.
+
+## Preview Text
+
+- **Every email has preview text.** It renders next to the subject line in most inboxes and is the second hook. Never let it default to the first sentence of the body.
+- Write the preview text to complement the subject, not repeat it. If the subject names a person or a moment, the preview text adds the where, the tool, or the stakes.
+- Keep it 60-90 characters. Longer gets truncated on mobile.
+- Example pairing (product in subject, different beat in preview):
+  - Subject: Ammaar turned Logan into a song in Google AI Studio
+  - Preview: One prompt. Live on the Learn Prompting stream.
 
 ## Link Placement
 
@@ -103,23 +113,50 @@ For newsletter-specific rules (structure, images, upsell sections), see `lp-voic
 
 ### c. Course Launch / Enrollment
 
-**Tone:** Energetic but grounded. Lead with what the learner will be able to do, not what the course contains. Frame the paid offering as going deeper or going structured, never as unlocking what was held back.
+**Tone:** Entertaining and fun first, practical second. Lead with an opener that matches Learn Prompting's education authority: a classroom framing, a thought experiment, a curious specific detail, or a direct course reveal with clear stakes. The reader should feel like a lesson is starting, which makes the "Happy Learning!" sign-off feel earned rather than tacked on. Save the pure practical framing ("save 10 hours a week", "automate this workflow") for paid-conversion emails, trial nudges, and re-engagement. Frame the paid offering as going deeper or going structured, never as unlocking what was held back.
+
+**Opener variety is a hard rule.** The example below opens with "The only coding language required is English." Do NOT treat this as a template to copy. The next course launch email should start a different way. Rotate across: a direct course reveal, a thought experiment with a different framing, a single surprising user outcome, a specific detail from how the course was built, a contrarian observation about how most people learn the tool. Every launch should read like its own lesson, not a recycled formula.
+
+**Body structure for course launch emails:**
+
+1. Opener (varies per launch; matches the education-brand warmth and feeds into the "Happy Learning!" sign-off)
+2. Brief hinge sentence that sets up the course reveal
+3. Course reveal: what it is, what you do, what you walk away with
+4. Authority stamp if there's a credible person or team to cite, named with their title inline so the credential carries to readers outside the relevant social bubble (see the authority-stamp rule in `lp-voice-core.md`)
+5. Three-bullet "what you'll walk away with" list: outcome, execution, craft
+6. Instructor line: name, title, one credibility signal
+7. CTA on its own line
+8. "Happy Learning!" sign-off
 
 **Example:**
 
-> **Subject:** Google AI Studio Specialization is live
+> **Subject:** The Google AI Studio course is live. Ammaar turned Logan into a song.
+> **Preview:** Your turn. Go build something weird.
 >
 > Hey there,
 >
-> The Google AI Studio Specialization is available now.
+> The only coding language required is English. So what would you build? A shared trip planner where three friends argue over which city to hit first. A multiplayer drawing game that exposes which of your friends actually can't draw. A bedtime story that illustrates itself as you write. A language tutor that calls you out when your accent slips. Anything counts. Pick one.
 >
-> It's a hands-on course built with the team behind AI Studio. You'll go from a blank prompt to a deployed app with auth, a database, and a backend.
+> Hold onto that idea.
 >
-> If you watched the livestream, this goes deeper. If you missed it, this is the structured version.
+> **Build Real Apps in Google AI Studio** is live today. It's a hands-on walkthrough of vibe coding from blank prompt to deployed URL. You follow along with the exact prompts, you watch the app appear in the live preview, and you end with a working app you can send to people. No coding background needed.
 >
-> Enroll now
+> Last week, Logan Kilpatrick, who leads AI Studio at Google DeepMind, and Ammaar Reshi, who leads product and design for it, joined us on the Learn Prompting stream to build apps live in the tool they helped build. This course is the hands-on path to doing the same thing yourself.
+>
+> Here's what you'll walk away with:
+>
+> - **A working app at the end of every lesson**, deployed and ready to share, not a half-finished tutorial you close and forget.
+> - **Copy-paste prompts for every step**, so you're never guessing what to type or why it worked.
+> - **The judgment calls a livestream skips**: when to let the model pick features, what to do when the preview breaks (it will), and how to publish so other people can actually use what you built.
+>
+> It's taught by Chandler Kilpatrick, Head of Education & Content at Learn Prompting, who has taught hundreds of thousands of people how to use generative AI.
+>
+> Start building:
+> [course URL]
 >
 > Happy Learning!
+
+**Note on partnership claims:** Do not claim a course was "built with" or "built alongside" an external team (Google AI Studio team, OpenAI, etc.) unless that partnership is formally confirmed. Reference public events (livestreams, workshops) as facts, which is social proof without overclaiming. When naming people from those events, use their titles inline per the authority-stamp rule in `lp-voice-core.md`.
 
 ### d. Trial-to-Paid Conversion / Re-Engagement
 
@@ -160,6 +197,7 @@ For newsletter-specific rules (structure, images, upsell sections), see `lp-voic
 - Open with context or a hook, never a greeting
 - Educational tone: the email should teach something, even if its primary purpose is promotion
 - Welcome new learners warmly: "If you're new to generative AI, you're in the right place"
+- **Entertaining use cases over purely practical ones for brand/launch content.** For top-of-funnel and course launches, lead with fun: a weird output, a live moment, a ridiculous experiment. The value being sold on this kind of email is *experimentation and learning* — the feeling of "I want to go try that right now." Save the pure practical framing ("save 10 hours a week", "automate this workflow") for paid-conversion emails, trial nudges, and re-engagement. Different jobs, different tones.
 
 ## Copywriting Rules
 
