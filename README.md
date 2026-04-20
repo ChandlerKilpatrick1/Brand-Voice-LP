@@ -15,6 +15,9 @@ learnprompting-growth-skills/
 ├── .gitignore
 ├── output/                        ← All skill outputs, flat (git-ignored, local only)
 │
+├── lp-launch-announcement/        ← Launch announcement workflow (channel-by-channel)
+│   └── SKILL.md                   ← Drafts first-post launch copy for email, LinkedIn, Twitter/X, Discord
+│
 └── lp-brand-foundation/           ← Shared brand reference library (never run directly)
     ├── SKILL.md                   ← Index: tells workflows which files to load
     └── references/
@@ -35,7 +38,9 @@ learnprompting-growth-skills/
 
 ## Skill Descriptions (for Claude Chat Projects)
 
-No workflow skills have been created yet. The brand foundation is ready for workflows to reference. See CLAUDE.md for how to add new skills.
+- **lp-launch-announcement** — Drafts launch announcement copy for a new Learn Prompting course, specialization, product, or event across email, LinkedIn, Twitter/X, and Discord. Captures a shared base message once, then drafts one channel at a time so every asset fits its channel's voice while the core message stays consistent. Use for first-post launch copy, not mid-campaign follow-ups.
+
+See CLAUDE.md for how to add new skills.
 
 ## How to Update Skills
 
