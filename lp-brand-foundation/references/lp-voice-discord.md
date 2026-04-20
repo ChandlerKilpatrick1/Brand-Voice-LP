@@ -31,9 +31,29 @@ Load lp-voice-core.md first. These rules layer on top of the core voice for Disc
 When posting official announcements (new courses, events, releases) in announcement channels:
 
 - Lead with what's new and what community members can do with it
-- Keep it short: 2-4 sentences max for the core announcement
+- Keep it short: 2-4 sentences max for the core announcement, plus bullet points if listing proof points or features
 - Link to the full resource (course page, blog post, event registration)
 - Encourage discussion: "If you try it, drop your results in #share-your-work" (genuine, not engagement theater)
+
+### Announcement Hooks
+
+Discord members already opted in to this community. They share context, inside jokes, and experiences. The hook's job isn't to stop a scroll (like Twitter or LinkedIn) — it's to signal "this is relevant to you specifically."
+
+**Use insider callbacks over social-media-style hooks.** Reference a specific moment the community witnessed: a livestream, a discussion in a channel, a shared experiment. "Remember how Ammaar turned Logan into a song?" works because the server was there when it happened. "Exciting news!" does not.
+
+**What works:**
+- Callbacks to shared community moments (livestreams, events, discussions)
+- Direct statements that assume familiarity ("the thing we showed on stream last week")
+- Peer-to-peer tone, as if a team member is posting, not a brand account
+
+**What doesn't:**
+- Generic excitement ("Big announcement!" "Exciting update!")
+- Social-media hooks transplanted into Discord ("Most people don't know this...")
+- Overly polished marketing language (the community can tell)
+
+### Tone: More Playful Than Other Channels
+
+Discord is the most informal channel. The voice is still smart and authoritative, but it can lean into humor, community-native language, and playful phrasing more than LinkedIn, email, or Twitter. "Build unhinged apps" lands here in a way it wouldn't in an email. Match the energy of how the community actually talks, while staying on-brand.
 
 ## Community Responses
 

@@ -58,6 +58,16 @@ Factual coverage is presented first, cleanly separated from opinion. A labeled "
 
 **Example:** "My Thoughts" sections in newsletters follow a full product walkthrough and appear under their own heading, creating a clear boundary between coverage and commentary.
 
+### The Authority Stamp (Titles Inline)
+
+When name-dropping a credible person, team, or organization for authority, include their title or role in the same sentence. The goal is for the credential to carry to readers who don't already know the name. "Logan Kilpatrick and Ammaar Reshi joined us on stream" reads as filler to a Business Leader outside the AI Twitter bubble. "Logan Kilpatrick, who leads AI Studio at Google DeepMind, and Ammaar Reshi, who leads product and design for it, joined us on stream" makes the authority land.
+
+Applies across every channel. Social posts, emails, landing pages, Discord announcements, anywhere a name is being used to transfer authority rather than just identify a person.
+
+**Do:** "The Prompt Report, the first academic survey of prompting techniques, catalogued 200+ methods." "Sander Schulhoff, Learn Prompting's founder and lead author on The Prompt Report..."
+
+**Don't:** "Sander has been saying this for a while." "The Prompt Report covered this." (Names and titles stripped; readers who don't know the reference get nothing.)
+
 ---
 
 ## Tone Spectrum
@@ -101,6 +111,21 @@ The default setting is slightly right of center on both axes: measured-warm. Tec
 - "What to watch for" framing: invite experimentation, not passive consumption
 - Close with a next step or something to try, not a summary
 - Forward-looking: "This is where the field is heading" is fine when grounded in evidence
+
+### Cross-Asset Awareness (Non-Repetition)
+
+Before drafting any piece for a subscribed audience, check what has already been published to the same audience in the last 2 to 4 weeks. Scan adjacent assets: the most recent newsletter, recent blog posts, recent promo emails, pinned social posts, and any event recap that covered the same product or story.
+
+**The rule:** Do not re-tell a hook, moment, anecdote, or data point that the same audience has already read in a recent asset. Engaged subscribers notice repetition faster than any other signal, and it makes the brand feel lazy instead of thoughtful.
+
+**What to do when the natural hook is already taken:**
+
+- **Rotate to a different angle.** If the newsletter told the story of the live demo, the launch email uses a credibility stamp framing instead of a story framing.
+- **Zoom in on what was glossed over.** If the recap listed features, the follow-up explains the judgment call behind one specific feature.
+- **Address a different ICP.** If the last asset spoke to practitioners, the next one lands the same news with a business-leader frame.
+- **Use the prior asset as reference, not retelling.** "Last week's livestream" as a one-clause callback is fine. Re-narrating the livestream's best moment is not.
+
+This applies to every channel but matters most for email and LinkedIn, where the same reader is likely to see both the recap and the follow-up.
 
 ---
 

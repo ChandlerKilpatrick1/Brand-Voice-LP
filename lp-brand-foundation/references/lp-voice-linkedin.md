@@ -22,7 +22,7 @@ Load lp-voice-core.md first. These rules layer on top of the core voice for Link
 - Use line breaks and whitespace generously for mobile readability
 - Always end with a link or CTA on its own line: "Link: [url]" or "Full course: [url]"
 - Bold text sparingly for emphasis on key claims or numbers
-- Hashtags at end (3-5 max)
+- **No hashtags.** Learn Prompting LinkedIn posts do not use hashtags. They read as generic marketing filler and are not used on this channel.
 
 ## Hook Optimization
 
@@ -62,7 +62,6 @@ Learn Prompting uses emoji sparingly on LinkedIn, not as signature formatting:
 1. Bold opening line optimized for the "see more" cut (~210 characters): a specific number, finding, or announcement
 2. Context and evidence: what happened, what it means, with specific details
 3. Practical details (date, time, link) toward the bottom
-4. Hashtags at end (3-5 max)
 
 **Example (event promotion):**
 
@@ -78,7 +77,6 @@ Learn Prompting uses emoji sparingly on LinkedIn, not as signature formatting:
 2. Evidence from The Prompt Report, benchmark data, or direct experimentation
 3. Implication for the reader's work: what this means for how they build, hire, or invest
 4. Institutional proof or a link to go deeper
-5. Hashtags at end (3-5 max)
 
 ---
 
@@ -116,6 +114,7 @@ All LinkedIn content uses the brand voice. No personal/first-person voice.
 
 ## What to Avoid on This Channel
 
+- Hashtags (Learn Prompting LinkedIn posts do not use them)
 - Emoji bullet points (use standard text bullets)
 - Posts over 2,500 characters
 - Generic hooks that could apply to any AI company ("AI is moving fast")

@@ -18,30 +18,56 @@ Use this file when creating any visual or designed asset: social media graphics,
 
 ## Color Palette
 
-### Primary Colors
+The brand is built around a green called **Gossamer** (`#069871`), paired with a custom near-black and the Tailwind gray scale. Green is the primary accent: it appears on the homepage as backgrounds, text, and borders, and is defined in the codebase as a full color family with alt, hover, and light variants.
 
-**Dark/deep backgrounds:** The site uses dark backgrounds as a primary design surface, consistent with modern tech/education platforms.
+**Source:** Extracted from the compiled Tailwind CSS at `learnprompting.org/_next/static/css/972e50907c0edeb0.css` plus visual audit of the homepage, April 2026.
 
-**Accent colors:** The site uses vibrant accent colors for CTAs, interactive elements, and emphasis. Specific colors appear to include blues and purples.
+### Primary Brand Color — Gossamer Green Family
 
-**White text:** Primary text color on dark backgrounds, used for headlines and body copy.
+| Token | Hex | Usage |
+|---|---|---|
+| **Gossamer** (primary) | `#069871` | Primary brand accent — backgrounds, text, borders, gradient starts |
+| Gossamer-alt | `#07A27E` | Brighter alternate, typically paired with the base in gradients |
+| Gossamer-hover | `#04785A` | Darker hover/active state for interactive elements |
+| Gossamer-light | `#4CC9A6` | Lighter tint for soft backgrounds and gradient endpoints |
 
-### Secondary Colors
+**Rule:** Gossamer is the brand's signature hue. Any new asset that calls for an accent color should use Gossamer (or a variant from the family above) rather than introducing a new color. Gradients from Gossamer to Gossamer-alt or Gossamer-light are an established pattern in the codebase.
 
-**Difficulty-level colors:** The documentation and courses use a specific color system tied to difficulty levels:
-- 🟢 Green: Beginner
-- 🔵 Blue: Intermediate
-- 🔷 Blue diamond: Advanced
-- 💎 Diamond: Expert
+### Supporting Neutrals
 
-These colors are functional, not decorative. They should be used consistently whenever difficulty levels appear.
+| Token | Hex | Usage |
+|---|---|---|
+| Primary dark | `#13141D` | Dark button/card backgrounds, wordmark, primary text on light surfaces |
+| Primary dark hover | `#212433` | Dark button hover state |
+| White | `#FFFFFF` | Main light-mode background, text on dark/green buttons |
+| Black | `#000000` | Primary text on some light-mode surfaces |
 
-<!-- TODO: Extract exact hex/RGB values from design source files. Key colors to confirm:
-- Background color(s)
-- Primary accent color for CTAs
-- Text colors (primary, secondary)
-- Difficulty level indicator colors
-- Gradient stops if applicable
+### Neutral / Gray Scale (Tailwind)
+
+| Token | Hex | Usage |
+|---|---|---|
+| Gray-100 | `#F3F4F6` | Section backgrounds, subtle fills |
+| Gray-200 | `#E5E7EB` | Borders, dividers, hairlines |
+| Gray-400 | `#9CA3AF` | Muted / tertiary text |
+| Gray-500 | `#6B7280` | Footer text, metadata, secondary copy |
+| Gray-700 | `#374151` | Dark-mode borders |
+| Gray-800 | `#1F2937` | Dark-mode background |
+
+### Difficulty-Level Indicators
+
+The documentation and courses use emoji-based difficulty badges, rendered by the platform emoji font rather than as CSS color swatches:
+
+- 🟢 Beginner
+- 🔵 Intermediate
+- 🔷 Advanced
+- 💎 Expert
+
+These are functional, not decorative, and should appear consistently whenever difficulty levels are referenced. Because they are emoji, they have no standalone hex codes on the live site. If a bespoke SVG version is ever needed (e.g. for print or custom graphics), the hex values are a separate design decision that must be approved by the design team before use.
+
+<!-- TODO: Still needed from design source files:
+- Gradient stops, if any are used in hero sections or marketing assets
+- Confirmed custom hex for any brand color not pulled from Tailwind defaults
+- Bespoke difficulty badge hex codes if SVG versions are ever produced
 -->
 
 ---
@@ -145,7 +171,7 @@ The 🟢 🔵 🔷 💎 difficulty progression is a distinctive brand convention
 The overall visual identity communicates:
 
 - **Research credibility** — clean, structured layouts; institutional partner logos
-- **Accessibility** — welcoming colors, friendly mascot, clear difficulty progression
+- **Accessibility** — Gossamer green as a warm, non-corporate accent; friendly mascot; clear difficulty progression
 - **Modern and technical** — dark themes, syntax highlighting, clean sans-serif typography
 - **Scale and authority** — large numbers prominently displayed, institutional proof
 
@@ -182,7 +208,6 @@ The site does NOT look like: a children's education platform, an enterprise SaaS
 
 <!-- These require access to design source files or the design team: -->
 
-- Exact hex/RGB color codes for all palette colors
 - Font family name and weight specifications
 - Logo files in SVG and PNG formats (light and dark versions)
 - Minimum logo size and clear space rules
