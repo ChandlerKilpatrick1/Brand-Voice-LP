@@ -100,6 +100,7 @@ The default setting is slightly right of center on both axes: measured-warm. Tec
 ### General Rules
 
 - Open with a concrete fact, finding, or product name. Never open with a rhetorical question or throat-clearing.
+- **Lead with the insight, not the source.** When a piece draws from a livestream, event, research session, or conversation, open with the substance: the finding, benchmark, or observation that matters. The source is context, not the story. Reference it naturally mid-piece or omit it entirely. Never open with "We ran a livestream..." or "Last week we spoke with..."
 - One idea per paragraph. Short paragraphs (1-3 sentences) with generous whitespace.
 - Motivating example before theory: show what a technique does before explaining how it works.
 - Close with a next step, something to try, or a warm sign-off. Never close with a summary or a sales pitch.
