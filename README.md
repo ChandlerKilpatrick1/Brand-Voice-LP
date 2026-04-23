@@ -18,6 +18,9 @@ learnprompting-growth-skills/
 ├── lp-launch-announcement/        ← Launch announcement workflow (channel-by-channel)
 │   └── SKILL.md                   ← Drafts first-post launch copy for email, LinkedIn, Twitter/X, Discord
 │
+├── lp-community-outreach/         ← External-community campaign workflow
+│   └── SKILL.md                   ← Researches, shortlists, and drafts outreach for Reddit, Discord, Telegram, Slack, HN, etc.
+│
 └── lp-brand-foundation/           ← Shared brand reference library (never run directly)
     ├── SKILL.md                   ← Index: tells workflows which files to load
     └── references/
@@ -39,6 +42,8 @@ learnprompting-growth-skills/
 ## Skill Descriptions (for Claude Chat Projects)
 
 - **lp-launch-announcement** — Drafts launch announcement copy for a new Learn Prompting course, specialization, product, or event across email, LinkedIn, Twitter/X, and Discord. Captures a shared base message once, then drafts one channel at a time so every asset fits its channel's voice while the core message stays consistent. Use for first-post launch copy, not mid-campaign follow-ups.
+
+- **lp-community-outreach** — Plans and drafts external-community outreach campaigns (Reddit, Discord, Telegram, Slack, HN, Indie Hackers, niche forums). Researches candidate communities, assesses their self-promo rules and cultural norms, tiers them by fit and feasibility, and drafts community-specific posts one community at a time. Use when a launch needs reach beyond LP's owned channels. Not for owned-channel copy.
 
 See CLAUDE.md for how to add new skills.
 
