@@ -36,7 +36,8 @@ learnprompting-growth-skills/
         ├── lp-icp.md                  ← 3 validated ICPs + subscriber enrichment data
         ├── lp-analytics-benchmarks.md ← Performance metrics, subscriber demographics, email data
         ├── lp-brand-kit.md            ← Visual identity: colors, fonts, logo usage
-        └── lp-business-context.md     ← Business challenges, revenue model, growth strategy context
+        ├── lp-business-context.md     ← Business challenges, revenue model, growth strategy context
+        └── lp-real-examples.md        ← Annotated real LP marketing assets (emails, social posts) showing voice rules in working form
 ```
 
 ## Skill Descriptions (for Claude Chat Projects)

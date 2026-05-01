@@ -28,12 +28,12 @@ This skill holds all shared brand references for Learn Prompting. It produces no
 | `references/lp-analytics-benchmarks.md` | Performance metrics, subscriber demographics, Beehiiv email data, traffic sources. Operational metrics. | Needs performance context, benchmarks, or strategy data. Most content workflows do NOT need this. |
 | `references/lp-brand-kit.md` | Visual brand identity: logo, color palette, typography, imagery rules, layout patterns, asset specs by channel | Creates or briefs any visual/designed asset (graphics, decks, PDFs, email headers, event banners) |
 | `references/lp-business-context.md` | Active business challenges, revenue model status, pricing tensions, growth channel exploration. Strategic context, not content rules. | Needs strategic context for campaign planning, positioning, or growth strategy. NOT for standard content creation. |
+| `references/lp-real-examples.md` | Annotated real LP marketing assets (emails, social posts) showing the voice rules in working form, with notes on what to avoid replicating verbatim for Cross-Asset Awareness. | Needs a concrete reference for how a voice rule looks in practice, or wants to verify how a recent comparable asset was framed before drafting. |
 
 ## Files not yet created (add when ready)
 
 - `references/lp-voice-youtube.md` — YouTube channel rules (add when video content strategy is defined)
 - `references/lp-linkedin-templates.md` — LinkedIn post templates by type (add when brand posting patterns are documented)
-- `references/lp-real-examples.md` — Annotated real LinkedIn/social posts (add when examples are collected)
 - `references/lp-voice-blog.md` — Blog-specific voice and structure rules (add when blog patterns are documented)
 - `references/lp-voice-docs.md` — Documentation/course content voice rules (add when writing guide is formalized)
 
