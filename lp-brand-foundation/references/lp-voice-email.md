@@ -65,7 +65,7 @@ For newsletter-specific rules (structure, images, upsell sections), see `lp-voic
 
 ## Sign-off
 
-- Standard sign-off: "Happy Learning! — Learn Prompting Team"
+- Standard sign-off: "Happy Learning! - Learn Prompting Team"
 - This creates a consistent, human feel and avoids ending on a transactional note
 - **Never end an email on a sales line.** The last sentence of the email body should never be a purchase prompt (e.g., "Preorder before then and lock in $100"). Always follow the final CTA with the warm sign-off.
 
@@ -139,7 +139,7 @@ For newsletter-specific rules (structure, images, upsell sections), see `lp-voic
 >
 > Hold onto that idea.
 >
-> **Build Real Apps in Google AI Studio** is live today. It's a hands-on walkthrough of vibe coding from blank prompt to deployed URL. You follow along with the exact prompts, you watch the app appear in the live preview, and you end with a working app you can send to people. No coding background needed.
+> **Build Real Apps with Google AI Studio** is live today. It's a hands-on walkthrough of vibe coding from blank prompt to deployed URL. You follow along with the exact prompts, you watch the app appear in the live preview, and you end with a working app you can send to people. No coding background needed.
 >
 > Last week, Logan Kilpatrick, who leads AI Studio at Google DeepMind, and Ammaar Reshi, who leads product and design for it, joined us on the Learn Prompting stream to build apps live in the tool they helped build. This course is the hands-on path to doing the same thing yourself.
 >

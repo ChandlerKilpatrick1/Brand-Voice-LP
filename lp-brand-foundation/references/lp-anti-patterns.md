@@ -35,6 +35,17 @@ moreover, furthermore, additionally, notably, arguably, certainly, indeed, first
 ### Fake Authority
 "Many experts agree...", "Studies show..." (without citing actual studies), "Research suggests...", "Experts recommend...", "According to recent findings...", "It is widely accepted that..."
 
+### Soft Authority Claims (Quantifying Without Citation)
+Phrases that imply data without citing any. They sound research-grounded but have no source. Same family as fake authority but harder to catch because they don't directly invoke "research" or "experts." Quantifiers do the work that citations should.
+
+- "Most teams haven't..."
+- "Few companies have..."
+- "Very few practitioners..."
+- "Almost no one is doing..."
+- "The majority of [users/teams/companies]..."
+
+The fix: cite the specific source if you have one, or remove the quantifier and let the post stand on the specifics that follow. Real example caught in review: "two new project builds, both designed around capabilities most teams haven't tried in production yet" was a soft authority claim with no source. Removing "most teams haven't tried in production yet" left the post stronger.
+
 ### Weak Conclusions
 "In conclusion", "To summarize", "In summary", "Overall...", "By following these tips, you'll..."
 

@@ -137,6 +137,39 @@ Before drafting any piece for a subscribed audience, check what has already been
 
 This applies to every channel but matters most for email and LinkedIn, where the same reader is likely to see both the recap and the follow-up.
 
+### Audience-Stage Framing in Practice
+
+The same news lands differently depending on what the audience has already received. A typical course launch produces four sequential audience stages, each with a distinct frame:
+
+1. **Pre-launch / event audience (Stage 0).** A free event, livestream, or workshop introduces the topic and lightly teases the upcoming product. Frame: educational, not sales-led.
+2. **Recording / follow-up (Stage 1).** Day-of or day-after email delivering the recording, with a brief forward-looking line about what's coming next. Frame: transactional, sub-segment (b) in `lp-voice-email.md`.
+3. **Launch announcement (Stage 2).** Full course or product reveal with vivid project descriptions, authority stamps, and "what you'll walk away with" bullets. Frame: course launch, sub-segment (c) in `lp-voice-email.md`.
+4. **Momentum / re-engagement (Stage 3+).** Subsequent touches frame as "what's new" or "course is growing," not as relaunches. New content (additional projects, new lessons, fresh capabilities) is the lead. Past launches are referenced in passing only. Pricing FOMO, if any, sits in a soft line near the bottom for fence-sitters.
+
+Each stage avoids retelling the prior stage's beats:
+- Stage 1 does not relive the event.
+- Stage 2 does not redescribe the recording's content.
+- Stage 3 does not relaunch the course.
+
+When a Stage 3 frame mistakenly leads with launch news the audience already saw, it reads as repetitive and burns trust. The fix is always to identify what's genuinely new since the prior touch and lead with that.
+
+### Mailing List Segments (Beehiiv)
+
+Two colloquial team labels can map to the same Beehiiv segment, and missing the overlap is the most common source of Cross-Asset failures. Confirm segment definitions before applying Cross-Asset Awareness.
+
+Current segments (as of late April 2026):
+
+- **Non-Imported Users**: ~182,000 subscribers. Users who manually signed up for the newsletter or were auto-enrolled through Thinkific. The default audience for the regular newsletter.
+- **Unengaged - 90 days**: Subscribers who have been signed up for 90+ days and have never opened a newsletter. Currently excluded from the newsletter.
+- **Unengaged - 190 days**: Subscribers who have been signed up for 190+ days and have never opened a newsletter. Previously the exclusion threshold; superseded by the 90-day version, but still referenced in past send filters (the April 17, 2026 Google AI Studio launch email used this exclusion).
+- **Google AI Studio Sign List**: Users who signed up for the Google AI Studio livestream on Luma. ~1,800 subscribers. The team's colloquial "Luma list" maps to this segment.
+
+The newsletter sends to **Non-Imported Users**, currently excluding **Unengaged - 90 days** (changed recently from the 190-day threshold).
+
+HackAPrompt segments are tracked separately and are not relevant for Learn Prompting content workflows.
+
+For the canonical, current source (segment names and sizes evolve), see [Content / Beehiiv Segments](https://www.notion.so/atriumacademy/Content-Beehiiv-Segments-3505f0444abe80c3802fc068ae52ce9e) in Notion.
+
 ---
 
 ## Sentence-Level Preferences

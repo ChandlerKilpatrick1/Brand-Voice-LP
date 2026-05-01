@@ -51,6 +51,17 @@ Threads are appropriate for research breakdowns where each tweet is a self-conta
 >
 > A 76-page survey of 1,500+ prompting papers, analyzing EVERY prompting technique, Agents, & more
 
+### Personal / Instructor Account (Blank Slate)
+
+For LP team members building authority on their own X account from a low follower base (an instructor, founder, or contributor stepping into public voice), the strategy differs from LP brand:
+
+- **Single dense tweet over thread.** Threads compound on existing audience scrolls. A blank account has none, so a single substantive tweet works harder per impression and is easier to retweet or quote.
+- **Opinion-led opener over announcement opener.** Authority on X comes from making calls others can agree or disagree with, not from announcing news. A specific judgment ("Veo is the first generative video model that ships in real apps without looking like AI") earns more reach than a feature description.
+- **First-person voice.** "I built," "I'd trust." The account is a person, not a brand. The voice should read as a builder, not a broadcaster. This is the explicit exception to the third-person brand voice rule.
+- **Tag relevant authorities in the first ~280 characters.** Notification placement matters more for personal accounts than for LP brand because notifications are how the post surfaces beyond the (small) follower count. Tags below the show-more cut do not trigger notifications.
+- **Pin the strongest post.** A blank profile loses cold visitors on first scroll. Pinning a post that demonstrates judgment plus a specific build plus relevant tags converts profile visitors faster.
+- **Cadence beats one-shot.** One post does not build a niche. A weekly cadence of opinion-led, specific posts compounds in 6-8 weeks. A single post that goes silent afterward wastes the seasoning.
+
 ---
 
 ## Formatting

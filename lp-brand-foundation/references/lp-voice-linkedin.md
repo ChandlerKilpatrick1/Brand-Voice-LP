@@ -39,6 +39,17 @@ Bad hooks:
 - Vague promises ("This will change how you think about prompting")
 - Trend commentary without a specific angle ("AI is moving fast")
 
+## Tagging Discipline
+
+When tagging accounts on a LinkedIn post, prioritize the company page that's directly relevant to the specific claim, not the generic corporate parent.
+
+- **Do:** Tag Google DeepMind for a post about Veo (Veo is a DeepMind model; the followers are AI-focused decision-makers).
+- **Don't:** Tag Google for the same post (Google's LinkedIn followers are too broad; the notification surfaces to no one specifically interested).
+
+The principle is relevance over reach. A tag earns its place when the followers of the tagged account are likely the readers you want.
+
+For individuals: tag sparingly. Repeat-tagging the same person (a frequent collaborator, an instructor, a guest) across consecutive LP posts dilutes the signal. If a name has appeared in the last two LP posts, leave it out of this one and let the post stand on its content.
+
 ## Emoji Usage
 
 Learn Prompting uses emoji sparingly on LinkedIn, not as signature formatting:

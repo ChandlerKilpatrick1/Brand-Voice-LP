@@ -63,7 +63,12 @@ Learn Prompting's research credentials are its strongest differentiator. No othe
 - AI Red-Teaming and AI Security Masterclass (available on-demand and live)
 
 **Specializations** (one-off paid courses, distinct from subscription):
-- Google AI Studio Specialization — "Build Real Apps in Google AI Studio." Project-based course with hands-on practical applications, video walkthroughs, copy-paste prompts, and certificate of completion. No coding experience required. Course is currently hosted on Thinkific at https://learnprompting.thinkific.com/courses/build-real-apps-with-Google-AI-Studio (the canonical landing page may change as the platform migrates off Thinkific).
+- Google AI Studio Specialization: "Build Real Apps with Google AI Studio." Project-based course with hands-on practical applications, video walkthroughs, copy-paste prompts, and certificate of completion. No coding experience required.
+  - **Course structure:** Foundations module, Tools & Features module, 6 project builds (Group Trip Planner, Draw and Guess, AI Storybook Creator, Language Learning App, AI Photo Animator with Veo, AI News Briefing App with Google Search grounding), and a Prompt Library.
+  - **Pricing:** $100 early bird (no fixed end date), $250 post-launch.
+  - **Canonical landing page:** https://learnprompting.org/specializations/google-ai-studio.
+  - **Launch livestream (April 1, 2026):** Co-hosted with Logan Kilpatrick (leads AI Studio at Google DeepMind) and Ammaar Reshi (leads product and design for AI Studio at Google DeepMind). Recording: https://www.youtube.com/live/nsAhrEOfkiE.
+  - **Lead instructor:** Chandler Kilpatrick.
 
 **Planned future product types:**
 - Masterclasses (not yet launched)
@@ -147,7 +152,7 @@ Learn Prompting's teaching methodology has specific conventions:
 - **Title:** Head of Education & Content
 - **Background:** Has taught hundreds of thousands of people how to use generative AI. Designs the hands-on projects and walkthroughs that make complex tools accessible to learners with no coding background. Lead instructor on the Google AI Studio Specialization.
 - **LinkedIn:** <!-- TODO: Add Chandler's LinkedIn URL -->
-- **X/Twitter:** <!-- TODO: Add Chandler's X handle -->
+- **X/Twitter:** https://x.com/OfficialChanK (account in early authority-building phase as of April 2026; low follower count)
 - **Use for:** Course launches and announcements where an instructor/spokesperson is named. Default face of vibe coding and build-mode content.
 
 ## Discovery Channels (Known)
