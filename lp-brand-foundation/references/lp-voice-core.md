@@ -46,6 +46,15 @@ Lead with a concrete, specific statement that names the product, company, or fin
 
 **Example:** "Google just shipped something BIG for AI Studio." Subject lines like "From screenshot to deployed app in 2 minutes" and "Google Just Unveiled AI-Generated Worlds."
 
+### The Magical-Outcome Open
+
+For product launches, the strongest hook names the magical real-world outcome the user can now create, not the feature that produced it. The reader should feel the wonder before they hear the spec. Pair the hook with a finished-product GIF or screenshot (see channel voice files for the visual-asset requirement).
+
+- **Do:** "Harry Potter moving photos are real." (Names the outcome a reader can imagine immediately. The "photo animator" feature is what makes it possible, but the hook leads with the magic, not the mechanic.)
+- **Don't:** "New AI photo animator project." (Matter-of-fact feature description. Names the tool, not what the reader can do with it. Reads as a release note, not a launch.)
+
+The test: would a non-technical reader feel an "oh, that's cool" reaction from the first line alone, before any explanation? If yes, the hook is doing its job. If they need the next sentence to understand the appeal, rewrite the open.
+
 ### The Show-Then-Tell Arc
 
 Present the product or technique in action (screenshot, demo, embedded tweet) before explaining what it is or why it matters. The reader sees the result before they hear the pitch.
