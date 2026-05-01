@@ -30,6 +30,7 @@ Load lp-voice-core.md first. These rules layer on top of the core voice for Disc
 
 When posting official announcements (new courses, events, releases) in announcement channels:
 
+- **Use first person.** Team-posted announcements in Discord read as "I just released…" or "I shipped…", not the third-person brand voice used on LinkedIn, X, or email. Discord is one of two explicit exceptions to the third-person rule (the other is personal/instructor X accounts, see `lp-voice-twitter.md`). The community already knows who's posting; brand-voice phrasing reads as corporate marketing in this space.
 - Lead with what's new and what community members can do with it
 - Keep it short: 2-4 sentences max for the core announcement, plus bullet points if listing proof points or features
 - Link to the full resource (course page, blog post, event registration)
