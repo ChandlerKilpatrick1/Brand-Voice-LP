@@ -59,6 +59,8 @@ Learn Prompting uses emoji sparingly on LinkedIn, not as signature formatting:
 
 ### LinkedIn Post (Event / Announcement)
 
+**Required: pair the post with a GIF or screenshot of the finished product.** Use a full-screen capture, not a cramped sidebar view. Posts that show the completed product in action outperform text-only announcements on this channel.
+
 1. Bold opening line optimized for the "see more" cut (~210 characters): a specific number, finding, or announcement
 2. Context and evidence: what happened, what it means, with specific details
 3. Practical details (date, time, link) toward the bottom

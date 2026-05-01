@@ -71,6 +71,7 @@ Required fields:
     - No specific framing that depends on an unresolved business decision
     - "Variant-agnostic" means the same copy must work regardless of downstream positioning decisions
 11. **Adjacent content already sent** — paste or link every asset the same audience has already seen about this launch in the last 2 to 4 weeks (newsletter recap, blog post, promo email, pinned social post). For each one, note the specific beats it covered (stories, moments, data points, project names) so those beats can be avoided in the launch copy. This is the implementation of the Cross-Asset Awareness rule in `lp-voice-core.md`. If nothing has been sent yet, write "None." Do not leave this field blank.
+12. **Visual asset** — link or path to a GIF, screenshot, or short video of the finished product in action. Required for any channel asset that's primarily visual (Twitter, LinkedIn, Discord). If no visual exists yet, the brief is incomplete: pause drafting and ask the user to produce one (a full-screen capture of the live product, not a cramped sidebar view) before continuing. Static-text launches without a visual underperform on these channels.
 
 Optional fields:
 - **Channel order** — if the user wants a specific sequence (otherwise default: Email → LinkedIn → Twitter/X → Discord)
@@ -129,6 +130,7 @@ Before presenting any draft, run this checklist:
 - **Concrete specifics over abstractions:** named projects, named models, named techniques, named people, named numbers.
 - **Active voice by default.**
 - **Channel-specific format check:** character counts, subject line rules, hashtag placement, CTA placement.
+- **Visual asset attached or referenced:** every launch post on a visual channel (Twitter, LinkedIn, Discord) must reference or attach the finished-product GIF/screenshot/video captured in the brief's "Visual asset" field. A launch that ships without one underperforms. If the brief is missing a visual, the draft is not ready to ship.
 - **The ultimate test** (from `lp-voice-core.md`): "Would this sound the same if any other AI education company wrote it?" If yes, add a Learn Prompting-specific concrete reference.
 
 If any check fails, revise before presenting. Do not present a draft that you know fails a rule.
@@ -185,6 +187,10 @@ ADJACENT CONTENT ALREADY SENT (last 2-4 weeks, same audience):
   - [asset name / link]: [specific beats covered — stories, moments, data points, project names to avoid re-telling]
   - [asset name / link]: [beats]
   (Write "None" if nothing has been sent yet. Do not leave blank.)
+
+VISUAL ASSET (GIF / screenshot / video of the finished product):
+  - [link or path]
+  (Required for Twitter, LinkedIn, Discord. Use a full-screen capture, not a cramped sidebar view. If none exists, pause drafting until one is produced.)
 
 CHANNEL ORDER: (optional, default Email → LinkedIn → Twitter/X → Discord)
 

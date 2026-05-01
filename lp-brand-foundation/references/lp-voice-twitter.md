@@ -21,6 +21,8 @@ Load lp-voice-core.md first. These rules layer on top of the core voice for X/Tw
 
 ### Product Launch
 
+**Required: every product-launch tweet pairs with a GIF or short video of the finished product in action.** Use a full-screen capture, not a cramped sidebar view. A static-text launch tweet underperforms on this channel. If no visual exists yet, the launch is not ready to ship.
+
 **Default to a single long-form tweet with substance**, not a thread. Threads are for research breakdowns or multi-part stories where each tweet genuinely stands alone. For announcements, a single tweet with full proof points, authority stamp, and link is more effective than a thin thread padded to fill 5-10 tweets.
 
 A product launch tweet should be dense: what shipped, what it does in concrete terms, who's behind it, what the reader walks away with, and where to go. Never so concise that it lacks substance.
