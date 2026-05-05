@@ -165,7 +165,6 @@ For each community:
 
 Before presenting any draft, run this checklist:
 
-- **Standard anti-patterns.** Scan against `lp-anti-patterns.md`. Banned words, no em-dashes, no banned opening cliches, no formulaic constructions, no fake authority, no weak conclusions, no engagement theater.
 - **No marketing-language tells in value-first communities.** "Excited to announce," "check out our new course," "unlock," "game-changer." External communities sniff these out instantly and downvote or remove.
 - **Concrete specifics over abstractions.** Named projects, named models, named techniques, named numbers. A post that could describe any course does not belong in any community.
 - **Disclosure.** If LP affiliation is relevant, it is disclosed. No stealth marketing. FTC and community rules both demand this.
@@ -175,6 +174,18 @@ Before presenting any draft, run this checklist:
 - **The ultimate test:** would this post survive the community's harshest commenter? If the most skeptical member would flag it as marketing, rewrite.
 
 If any check fails, revise before presenting.
+
+### Final QA gate: ai-writing-detector
+
+After the cultural-fit checklist passes, run the shared `ai-writing-detector` skill as the final QA gate. This is **mandatory** for every drafted asset before it is presented to the user.
+
+1. Invoke the `ai-writing-detector` skill on the current draft.
+2. The detector auto-resolves to `lp-anti-patterns.md` and `lp-voice-core.md` from the cwd. Confirm in the report.
+3. Apply every confirmed flag directly to the draft.
+4. Re-run the detector. Repeat until the report is **100% clean** (no confirmed flags remaining; borderline items resolved or explicitly justified).
+5. Only present the cleaned final draft to the user. Do not show intermediate detector reports unless asked.
+
+If the `ai-writing-detector` skill is not available, stop and tell the user — do not skip the gate or improvise a substitute.
 
 ---
 

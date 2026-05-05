@@ -116,24 +116,100 @@ For each channel:
 
 ---
 
-## Step 4: Anti-patterns and voice QA
+## Step 4: Anti-patterns and voice QA (mandatory gate)
 
-Before presenting any draft, run this checklist:
+This step is a HARD GATE. Drafts MUST NOT be presented to the user until they pass a full audit. The audit is output in chat as a structured section of the response, not held in internal reasoning.
 
-- **Banned words and phrases:** scan against `lp-anti-patterns.md`. No "delve," "unlock," "leverage," "seamless," "robust," "crucial," "revolutionize," "game-changer," "cutting-edge," etc.
-- **No em-dashes.** Anywhere. Ever. Use periods, commas, colons, or parentheses.
-- **No banned opening cliches:** "In the rapidly evolving world of," "In an era where," "As we navigate," "Have you ever wondered," "Picture this."
-- **No formulaic constructions:** "X isn't just Y, it's Z," "Not only X but also Y," "Whether X or Y."
-- **No fake authority:** "Many experts agree," "Studies show" without a cited source.
-- **No weak conclusions:** "In conclusion," "To summarize," "Overall."
-- **No engagement theater:** "Curious what others think?" "What do you think?" with no real dialogue.
-- **Concrete specifics over abstractions:** named projects, named models, named techniques, named people, named numbers.
-- **Active voice by default.**
-- **Channel-specific format check:** character counts, subject line rules, hashtag placement, CTA placement.
-- **Visual asset attached or referenced:** every launch post on a visual channel (Twitter, LinkedIn, Discord) must reference or attach the finished-product GIF/screenshot/video captured in the brief's "Visual asset" field. A launch that ships without one underperforms. If the brief is missing a visual, the draft is not ready to ship.
-- **The ultimate test** (from `lp-voice-core.md`): "Would this sound the same if any other AI education company wrote it?" If yes, add a Learn Prompting-specific concrete reference.
+### How the gate works
 
-If any check fails, revise before presenting. Do not present a draft that you know fails a rule.
+1. Run the full audit against the categories below.
+2. Output the audit before the draft, in a section titled "QA audit."
+3. Any FAIL: revise the draft, re-run the FULL audit (fixes can introduce new issues), output the new audit.
+4. The draft is presented only when every check is PASS.
+
+A draft known to fail any check must never reach the user. "I noticed a small issue, you can fix it" hand-offs are forbidden. Fix it, re-audit, then present.
+
+### Required audit format
+
+One line per category, marked PASS or FAIL, with the specific evidence that was checked. A line that says only "PASS" without evidence does not count as audited.
+
+Example output:
+
+> **Banned verbs (delve, leverage, harness, unlock, etc.):** PASS. Full body scanned, none present.
+> **Em-dashes:** PASS. Zero present.
+> **Rule-of-Three / staccato sentence clustering:** FAIL. "The ferns sway. The canopy shifts. You're back in the moment." Three consecutive short sentences with matching rhythm. Will revise.
+
+### Audit categories (every category required, in this order)
+
+**From `lp-anti-patterns.md` (audit every section in the file):**
+- Banned verbs
+- Banned adjectives
+- Banned nouns
+- Banned adverbs and transitions
+- Filler phrases
+- Opening cliches
+- Empty intensifiers
+- Formulaic constructions (the big ones, including "X isn't just Y, it's Z," "Not only X but also Y," "Whether X or Y," "On one hand... on the other," "It's not about X, it's about Y")
+- Fake authority claims
+- Soft authority quantifiers (without citation)
+- Weak conclusions
+- AI-specific tells
+- Hedging clusters (including "actually," "just," "maybe" as flagged in the lp-voice-core.md Revision Checklist)
+- Em-dashes (zero tolerance, including in meta-commentary inside this file)
+- Rule-of-Three overuse (triple-staccato sentence clusters, triple adjectives, three-point structures in every paragraph)
+- Signposting overdose
+- Learn Prompting-specific anti-patterns ("democratizing AI," "empowering," "future-proof your career," "stay ahead of the curve," etc.)
+
+**From `lp-voice-core.md` Revision Checklist:**
+- Active voice (any passive voice flagged with the actor identified)
+- Concrete specifics over abstractions (named models, numbers, techniques, people)
+- Reader as protagonist
+- Frame paid as deeper, never as unlocked
+- Authority stamp (titles inline) where names transfer authority
+- The ultimate test: "Would this sound the same if any other AI education company wrote it?"
+
+**Channel-specific (load the channel's voice file and audit its rules):**
+- Email: `lp-voice-email.md` (Hey there opening, Happy Learning sign-off, subject names a specific AI product, preview text 60-90 chars and complements rather than restates the subject, no full-sentence hyperlinks, one raw URL maximum on its own line, secondary links as hyperlinked text on their own line, CTA text 1-2 words)
+- LinkedIn: `lp-voice-linkedin.md` (hook under 210 chars, no hashtags, body 1,000-1,500 chars)
+- Twitter/X: `lp-voice-twitter.md` (each tweet ≤280 chars, tag list correct, no hashtags inside threads)
+- Discord: `lp-voice-discord.md` (2-4 sentence core, genuine discussion prompt, share-your-work rules)
+
+**Cross-asset awareness (from `lp-voice-core.md`):**
+- Adjacent assets the same audience has seen in the last 2-4 weeks have been confirmed (or the user paused for confirmation).
+- No re-told beats from those prior assets (stories, anecdotes, data points, moments, project names).
+- A different angle, ICP lens, or framing is used per the rotation rules.
+
+**Visual asset (for visual channels: Twitter, LinkedIn, Discord):**
+- A finished-product GIF, screenshot, or video is referenced or attached. Static-text launches without a visual underperform on these channels.
+
+### Failure handling
+
+If any check fails:
+
+1. Revise the draft to fix the failure.
+2. Re-run the FULL audit. Fixes can introduce new failures (e.g., rewording to remove a banned verb may introduce a banned adjective). Partial re-runs are not allowed.
+3. Output the new audit.
+4. Repeat until every check is PASS.
+
+Only then proceed to the automated detector gate below.
+
+### Automated detector gate (final, mandatory)
+
+Once the manual audit above is fully PASS, run the shared `ai-writing-detector` skill against the draft as the final automated check. The manual audit covers voice and content; the detector covers regex-level pattern coverage that's easy to miss in human reading.
+
+1. Invoke the `ai-writing-detector` skill on the current draft.
+2. The detector auto-resolves to `lp-anti-patterns.md`, `lp-voice-core.md`, and the channel voice file from the cwd.
+3. Apply every confirmed flag directly to the draft.
+4. Re-run the detector. Repeat until the report is **100% clean** (no confirmed flags; borderline items resolved or explicitly justified).
+5. Only after the detector is clean, present the cleaned final draft to the user. Do not show the detector report unless asked.
+
+If the `ai-writing-detector` skill is not available, stop and tell the user — do not skip the gate or improvise a substitute.
+
+### What this gate prevents
+
+- Banned words or phrases shipping in copy because they were missed in scanning.
+- The user being asked to do QA work that should have happened before presentation.
+- Rule drift between the reference files and what lands in drafts.
 
 ---
 

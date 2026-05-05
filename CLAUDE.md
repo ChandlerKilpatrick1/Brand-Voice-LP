@@ -24,6 +24,34 @@ Each skill folder has a `SKILL.md` that defines a complete workflow. The `lp-bra
 
 ---
 
+## Prerequisite: `ai-writing-detector` Skill
+
+Content-producing skills in this repo invoke the `ai-writing-detector` skill by name as their final automated quality gate, in addition to the manual audit described in the next section. That skill is shared across all four brand repos in this workspace and lives at `atrium-skills/ai-writing-detector/` (workspace root, unpacked). It must be installed to Claude Code's skill registry (typically `~/.claude/skills/ai-writing-detector/` or the equivalent runtime skills directory) before any content skill can complete its workflow.
+
+If a skill invokes `ai-writing-detector` and Claude Code reports the skill is not available, stop and tell the user the detector must be installed before the current skill can finish — do not skip the gate or improvise a substitute.
+
+Both LP content workflows (`lp-launch-announcement`, `lp-community-outreach`) currently invoke the detector. Any future LP skill that produces publishable content MUST bake the gate into its SKILL.md as the final step alongside the manual audit below.
+
+---
+
+## Quality Gate for All Content Creation
+
+Every content-producing request must end with an explicit anti-patterns and voice audit, output as a structured section of the response. This applies to skill-driven workflows, ad-hoc rewrites, and any Claude-generated text intended for use outside the conversation.
+
+The audit must:
+
+1. Cover every section in `lp-brand-foundation/references/lp-anti-patterns.md` (banned verbs, adjectives, nouns, adverbs, opening cliches, formulaic constructions, fake authority, weak conclusions, AI tells, hedging clusters, em-dashes, Rule-of-Three, signposting, Learn Prompting-specific anti-patterns).
+2. Cover the Revision Checklist in `lp-brand-foundation/references/lp-voice-core.md` (active voice, concrete specifics, reader-as-protagonist, frame-paid-as-deeper, authority stamp, the ultimate test).
+3. Cover the channel-specific rules in the relevant `lp-voice-[channel].md` file.
+4. Mark each category PASS or FAIL with the specific evidence that was checked. A line that says only "PASS" without evidence does not count as audited.
+5. Be visible in the response, not silent reasoning.
+
+If any check fails, the draft is not presented. Fix the failure, re-run the FULL audit (fixes can introduce new issues), output the new audit. The draft is presented only when every check passes. "I noticed a small issue, you can fix it" hand-offs are forbidden. Claude fixes it, re-audits, then presents.
+
+The canonical audit format and full category list lives in `lp-launch-announcement/SKILL.md` Step 4. Every existing and future content skill must adopt the same gate as its final step before presenting. Ad-hoc content requests with no skill match still run the same gate against the brand-foundation references.
+
+---
+
 ## Reference Loading Rules
 
 The skill files are authoritative on what to load. But these principles always apply:
@@ -74,6 +102,7 @@ As the marketing operation grows, new skills will be added for tasks like resear
 3. Workflow-specific references (if any) live inside the skill's own `references/` folder, not in brand-foundation
 4. Add the skill's trigger phrases to the YAML frontmatter so future requests route correctly
 5. Update the architecture tree in `README.md` to include the new skill folder and its description
+6. **If the skill produces publishable content** (posts, emails, articles, blurbs — anything read by a human outside this system), bake the manual audit gate (see "Quality Gate for All Content Creation" above) AND the `ai-writing-detector` gate directly into the workflow as its final steps: run the manual audit, then run the detector, revise, re-run until both score 100% pass. Voice guides win on conflicts — note any override in the output. Skills meant purely for internal strategy or analysis do not need these steps. The gates must live in the SKILL.md itself so the skill works when distributed standalone — do not rely on this file to carry the rule.
 
 ---
 
