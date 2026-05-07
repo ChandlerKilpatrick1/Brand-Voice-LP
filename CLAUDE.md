@@ -26,7 +26,18 @@ Each skill folder has a `SKILL.md` that defines a complete workflow. The `lp-bra
 
 ## Prerequisite: `ai-writing-detector` Skill
 
-Content-producing skills in this repo invoke the `ai-writing-detector` skill by name as their final automated quality gate, in addition to the manual audit described in the next section. That skill is shared across all four brand repos in this workspace and lives at `atrium-skills/ai-writing-detector/` (workspace root, unpacked). It must be installed to Claude Code's skill registry (typically `~/.claude/skills/ai-writing-detector/` or the equivalent runtime skills directory) before any content skill can complete its workflow.
+Content-producing skills in this repo invoke the `ai-writing-detector` skill by name as their final automated quality gate, in addition to the manual audit described in the next section. The skill is vendored into this repo at `ai-writing-detector/` and must be installed to Claude Code's skill registry before any content skill can complete its workflow.
+
+**Install (one-time, per teammate).** From this repo's root:
+
+```bash
+mkdir -p ~/.claude/skills
+ln -s "$(pwd)/ai-writing-detector" ~/.claude/skills/ai-writing-detector
+```
+
+Use a symlink (not a copy) so updates from `git pull` are picked up automatically. Verify with `ls ~/.claude/skills/`.
+
+**This is a synced mirror.** The canonical copy lives in `atrium-growth-skills`. Do not edit the detector here directly; edit it in the canonical repo and run `scripts/sync-detector.sh` from there to propagate.
 
 If a skill invokes `ai-writing-detector` and Claude Code reports the skill is not available, stop and tell the user the detector must be installed before the current skill can finish — do not skip the gate or improvise a substitute.
 
