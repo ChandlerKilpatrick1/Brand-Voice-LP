@@ -13,10 +13,13 @@ learnprompting-growth-skills/
 ├── README.md
 ├── CLAUDE.md
 ├── .gitignore
-├── output/                        ← All skill outputs, flat (git-ignored, local only)
+├── output/                        ← All skill outputs, flat. Git-ignored except *-ai-studio-weekly-drop.md (shared canonical record)
 │
 ├── lp-launch-announcement/        ← Launch announcement workflow (channel-by-channel)
 │   └── SKILL.md                   ← Drafts first-post launch copy for email, LinkedIn, Twitter/X, Discord
+│
+├── lp-ai-studio-weekly-drop/      ← Weekly Stage-3+ momentum announcement workflow
+│   └── SKILL.md                   ← Drafts the recurring weekly drop for two new AI Studio project builds across email, LinkedIn, Twitter/X, Discord
 │
 ├── lp-community-outreach/         ← External-community campaign workflow
 │   └── SKILL.md                   ← Researches, shortlists, and drafts outreach for Reddit, Discord, Telegram, Slack, HN, etc.
@@ -43,6 +46,8 @@ learnprompting-growth-skills/
 ## Skill Descriptions (for Claude Chat Projects)
 
 - **lp-launch-announcement** — Drafts launch announcement copy for a new Learn Prompting course, specialization, product, or event across email, LinkedIn, Twitter/X, and Discord. Captures a shared base message once, then drafts one channel at a time so every asset fits its channel's voice while the core message stays consistent. Use for first-post launch copy, not mid-campaign follow-ups.
+
+- **lp-ai-studio-weekly-drop**. Drafts the recurring weekly multi-channel announcement for two new project builds shipped to the Build Real Apps in Google AI Studio specialization. Stage 3+ momentum framing (course-is-growing, not relaunch). Channel order: email, then LinkedIn, then Twitter/X, then Discord (Chandler's first-person voice). Each channel passes a hard QA gate (manual anti-patterns audit + ai-writing-detector skill) before being shown. Default output is in-chat drafts; saving to `output/` requires explicit user confirmation.
 
 - **lp-community-outreach** — Plans and drafts external-community outreach campaigns (Reddit, Discord, Telegram, Slack, HN, Indie Hackers, niche forums). Researches candidate communities, assesses their self-promo rules and cultural norms, tiers them by fit and feasibility, and drafts community-specific posts one community at a time. Use when a launch needs reach beyond LP's owned channels. Not for owned-channel copy.
 

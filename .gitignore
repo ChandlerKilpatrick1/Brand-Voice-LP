@@ -1,5 +1,17 @@
-# Skill outputs — generated content, not reusable skill infrastructure
-output/
+# Skill outputs (generated content, not reusable skill infrastructure)
+# Default: everything in output/ is ignored.
+output/*
+
+# Exception: weekly-drop consolidated records ARE tracked in git.
+# Pattern matches files like output/2026-05-04-ai-studio-weekly-drop.md
+# These are shared canonical records of each Monday's launch announcement
+# across email, LinkedIn, Twitter, Discord. Tracked so the team has one
+# source of truth for what shipped each week, regardless of who ran the skill.
+!output/*-ai-studio-weekly-drop.md
+!output/*-ai-studio-weekly-drop-v*.md
 
 # macOS system files
 .DS_Store
+
+# Claude Code / Cowork local settings (user-specific, not shared)
+.claude/

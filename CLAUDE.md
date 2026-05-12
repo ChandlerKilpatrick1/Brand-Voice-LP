@@ -119,9 +119,11 @@ As the marketing operation grows, new skills will be added for tasks like resear
 
 ## Output Storage
 
-All skill outputs are saved to the root-level `output/` folder — a single flat directory. The file name distinguishes what produced it: `YYYY-MM-DD-descriptive-slug.md` where the slug indicates the skill and topic (e.g., `2026-04-05-prompt-hacking-linkedin.md`, `2026-04-10-course-launch-announcement.md`).
+All skill outputs are saved to the root-level `output/` folder, a single flat directory. The file name distinguishes what produced it: `YYYY-MM-DD-descriptive-slug.md` where the slug indicates the skill and topic (e.g., `2026-04-05-prompt-hacking-linkedin.md`, `2026-04-10-course-launch-announcement.md`).
 
-The `output/` folder is listed in `.gitignore`. Outputs are local working files, not version-controlled skill infrastructure. Each skill's SKILL.md specifies when and how to save here.
+By default, `output/` is git-ignored. Outputs are local working files, not version-controlled skill infrastructure. Each skill's SKILL.md specifies when and how to save here.
+
+**Exception: weekly-drop consolidated records are git-tracked.** Files matching the pattern `output/*-ai-studio-weekly-drop.md` (and versioned variants like `*-ai-studio-weekly-drop-v2.md`) are excluded from `.gitignore` and committed to the repo. This gives the team one shared canonical record of each Monday's multi-channel announcement, regardless of which teammate ran the skill. New skills that should be similarly tracked must explicitly declare the exception in `.gitignore` and update this section.
 
 ---
 
