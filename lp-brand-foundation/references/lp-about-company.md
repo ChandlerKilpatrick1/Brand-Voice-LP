@@ -64,7 +64,8 @@ Learn Prompting's research credentials are its strongest differentiator. No othe
 
 **Specializations** (one-off paid courses, distinct from subscription):
 - Google AI Studio Specialization: "Build Real Apps with Google AI Studio." Project-based course with hands-on practical applications, video walkthroughs, copy-paste prompts, and certificate of completion. No coding experience required.
-  - **Course structure:** Foundations module, Tools & Features module, 6 project builds (Group Trip Planner, Draw and Guess, AI Storybook Creator, Language Learning App, AI Photo Animator with Veo, AI News Briefing App with Google Search grounding), and a Prompt Library.
+  - **Course structure:** Foundations module, Tools & Features module, 10 project builds, and a Prompt Library. The project builds: Group Trip Planner, Draw and Guess, Storybook Creator, Language Learning App, Photo Animator (Veo), News Briefing App (Google Search grounding), Resume Builder (Google Search grounding), Conference App (Firestore-backed agenda), Competitor Intelligence Briefing (Google Search grounding), and Podcast Generator (long-context document processing + Gemini Live API).
+  - **Project-naming note:** the team has been dropping the "AI" prefix from project names in marketing copy as of May 2026 (e.g., "AI Photo Animator" → "Photo Animator", "AI Storybook Creator" → "Storybook Creator"). Match this convention in new content unless the team explicitly reinstates the prefix.
   - **Pricing:** $100 early bird (no fixed end date), $250 post-launch.
   - **Canonical landing page:** https://learnprompting.org/specializations/google-ai-studio.
   - **Launch livestream (April 1, 2026):** Co-hosted with Logan Kilpatrick (leads AI Studio at Google DeepMind) and Ammaar Reshi (leads product and design for AI Studio at Google DeepMind). Recording: https://www.youtube.com/live/nsAhrEOfkiE.
